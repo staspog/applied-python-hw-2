@@ -2,7 +2,6 @@ import os
 import logging
 from dotenv import load_dotenv
 
-# Загружаем переменные окружения
 load_dotenv()
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")

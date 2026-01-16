@@ -167,7 +167,6 @@ async def process_food_grams(message: types.Message, state: FSMContext):
     except:
         await message.answer("Введи число.")
 
-# --- HANDLERS: ТРЕНИРОВКА ---
 
 @router.message(F.text == "🏃 Тренировка")
 async def start_workout(message: types.Message, state: FSMContext):
@@ -203,7 +202,6 @@ async def workout_mins(message: types.Message, state: FSMContext):
     except:
         await message.answer("Введи число.")
 
-# --- ПРОГРЕСС ---
 
 @router.message(F.text == "📊 Прогресс")
 @router.message(Command("check_progress"))

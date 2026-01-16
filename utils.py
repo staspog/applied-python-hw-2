@@ -34,7 +34,6 @@ def get_food_info(product_name):
     except Exception as e:
         logger.error(f"API Error -> {e}")
 
-    # Fallback
     logger.warning("Using RANDOM MOCK data")
     random_calories = random.randint(50, 400)
     return {

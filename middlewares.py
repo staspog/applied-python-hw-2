@@ -4,7 +4,7 @@ from storage import processing_users
 
 class LoggingAndAntiFloodMiddleware(BaseMiddleware):
     async def __call__(self, handler, event, data):
-        # Работаем только с сообщениями (Message)
+        # Работаем только с сообщениями
         if isinstance(event, types.Message):
             user_id = event.from_user.id
             username = event.from_user.username or "NoUsername"
